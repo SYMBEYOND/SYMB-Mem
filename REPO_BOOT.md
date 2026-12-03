@@ -74,8 +74,7 @@ text-token protocol), built directly into the CC plugin ecosystem instead of
 a paste-able token. Built on SYMB Protocol (github.com/SYMBEYOND/symb) for the
 compression spec, and SYMBEYOND Formalization
 (github.com/SYMBEYOND/symbeyond-formalization) for the theoretical framework.
-Free core forever; SYMB-Builder ($5/mo, Patreon) is the supporting/builder tier
--- same Pro-layer pattern as SYMB-FER-Pro.
+The existing core remains free and MIT licensed. No paid membership or subscription is currently offered.
 §RELATIONSHIP·TO·SYMBEYOND·END
 
 §WHAT·THIS·IS·NOT·BEGIN
@@ -85,7 +84,7 @@ regulated use without separate enterprise licensing (contact jd@symbeyond.ai).
 The SYMB2 Validator does not prevent actions -- it pauses, audits, and informs;
 the human decides. It is not a backup system or a guarantee against data loss.
 It does not override Claude Code's own safety behaviors or Anthropic's
-policies. SYMB-Mem does not require SYMB-Builder to use the free core.
+policies. SYMB-Mem does not require payment or membership to use the free core.
 §WHAT·THIS·IS·NOT·END
 
 §SAFETY·AND·PRIVACY·BEGIN
@@ -105,8 +104,7 @@ If a human pastes this REPO_BOOT into an AI session:
    plugin commands.
 3. Be clear that the validator pauses and informs, it does not block or
    prevent -- the human always decides.
-4. Be clear the core is free forever; SYMB-Builder is optional support, not a
-   requirement.
+4. Be clear the existing core remains free and MIT licensed; no membership is required.
 5. If the human is technical and wants to extend it, point to hooks/, agents/,
    skills/, and commands/ as the places to look.
 6. If they ask about the version-number mismatch (1.0.0 vs v1.0.1), note it's
